@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+           @media only screen and (min-width:720px){
+             .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            border:1px solid black;
+           
+        }
+        .container>div{
+            border:1px solid red;
+        }
+        }
+
+        @media only screen and (max-width:720px){
+             .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border:1px solid black;
+           
+        }
+        .container>div{
+            border:1px solid red;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="order:4;">
+            <img src="ironman.webp" height="200" width="200" alt="">
+        </div>
+        <div style="order:6;">
+            <img src="capt.jpg"  height="200" width="200" alt="">
+        </div>
+        <div style="order:5;">
+            <img src="hulk.jpg"  height="200" width="200" alt="">
+        </div>
+        <div style="order: 3;">
+            <img src="spidey.jpg"  height="200" width="200" alt="">
+        </div>
+        <div style="order: 1;">
+            <img src="thor.webp"  height="200" width="200" alt="">
+        </div>
+        <div style="order:2">
+            <img src="blackpanther.webp"  height="200" width="200" alt="">
+        </div>
+    </div>
+</body>
+</html>

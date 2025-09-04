@@ -1,0 +1,66 @@
+<html>
+<head>
+<title>our first program</title>
+</head>
+<body>
+<header style="background-color:blue;">
+<h1 >Register Now</h1><h1> with DRF</h1>
+</header>
+<hr>
+<form>
+<label for="fname">Full Name <font color="red">*</font> </label>
+<input id="fname" type="text" placeholder="Enter fullname" required pattern="[a-zA-Z]{4,}"
+title="minm 4 chars above">
+<br><br>
+<span>Email</span>
+<input type="email" placeholder="Email">
+<br><br>
+<label>Phone</label>
+<input type="number" placeholder="Phone Number">
+<br><br>
+<label>Gender</label>
+<input type="radio" name="gender">Male
+<input type="radio" name="gender">Female
+<input type="radio" name="gender">prefer not to say
+<br><br>
+<label>DOB</label>
+<input type="datetime-local">
+<br><br>
+<label>Upload a profile</label>
+<input type="file">
+<br><br>
+<label>Select FAv color</label>
+<input type="color">
+<br><br>
+<label>Fav Actor</label>
+<select>
+<option>Pawan Kalyan</option>
+<option>Balayya</option>
+<option>Mahesh Babu</option>
+<option>Ram Charan</option>
+<option>Jr NTR</option>
+</select>
+<br><br>
+<label>City</label>
+<input list="city">
+<datalist id="city">
+<option>Chennai</option>
+<option>Hyderabad</option>
+<option>Benguluru</option>
+<option>Pune</option>
+<option>Indore</option>
+</datalist>
+<br><br>
+<label>feedback</label>
+<textarea rows="10" cols="30">
+</textarea>
+<br><br>
+<label>Create Password</label>
+<input type="password">
+<br><br>
+<input type="submit" value="Register Now">
+<input type="reset" value="cancel">
+</form>
+
+</body>
+</html>
